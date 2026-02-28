@@ -1,0 +1,14 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Environnements virtuels
+env/
+venv/
+
+# Fichiers temporaires
+*.log
+*.sqlite3
+
+# Secrets
+.env
